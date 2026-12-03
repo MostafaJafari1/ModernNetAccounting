@@ -11,7 +11,7 @@ public interface IJournalRepository
        long? expectedVersion = null,
        CancellationToken cancellationToken = default);
 
-    Task<JournalEntry> GetByIdAsync(
+    Task<JournalEntry?> GetByIdAsync(
         Guid streamId,
         long? version = null,
         CancellationToken cancellationToken = default);
