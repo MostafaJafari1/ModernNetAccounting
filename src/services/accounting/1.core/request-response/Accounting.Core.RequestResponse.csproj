@@ -7,7 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Folder Include="Journals\Queries\" />
+    <Compile Remove="Journals\Queries\GetJournalById\GetJournalByIdQuery.cs" />
+    <Compile Remove="Journals\Queries\GetJournalById\GetJournalByIdResponse.cs" />
+    <Compile Include="Journals\Queries\GetJournalById\GetJournalByIdQuery.cs" />
+    <Compile Include="Journals\Queries\GetJournalById\GetJournalByIdResponse.cs" />
   </ItemGroup>
 
   <ItemGroup>

@@ -1,4 +1,5 @@
 @Accounting.Endpoints.Api_HostAddress = http://localhost:5289
+@journalId = e3c5fa58-0b27-41ca-947e-bbfdf5f018b7
 
 GET {{Accounting.Endpoints.Api_HostAddress}}/weatherforecast/
 Accept: application/json
@@ -25,6 +26,12 @@ Content-Type: application/json
     }
   ]
 }
+
+###
+
+// Get Journal Entry by ID
+GET {{Accounting.Endpoints.Api_HostAddress}}/api/v1/journal/{{journalId}}
+Accept: application/json
 
 ###
 
